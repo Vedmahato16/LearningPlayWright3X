@@ -21,7 +21,7 @@ let a1_b2 = "mixed letters digits underscore";
 let Function = "invalid"; // valid because it is case sensitive
 
 let MyVar = "uppercase M";
-let myvar = "lowercase v";|
+let myvar = "lowercase v"|
 
 // Unicode letters and Unicode escape sequences are allowed
 

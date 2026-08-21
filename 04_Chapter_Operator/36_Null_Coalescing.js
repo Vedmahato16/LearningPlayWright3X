@@ -15,3 +15,4 @@ console.log(f); // Output: "value"
 let api_response = null;
 let response_code = api_response ?? "{}" ;
 console.log(response_code); // Output: "{}"
+

@@ -2,7 +2,7 @@
 
 let age = 7;
 
-while(true){
+while(true){    //while loop will be executed always
     if(age >10){
         break;
     }

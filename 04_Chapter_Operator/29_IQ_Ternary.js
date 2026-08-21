@@ -5,3 +5,6 @@ let category = statusCode < 300 ? "Success" :
         statusCode < 500 ? "Client Error:" : "Server Error";
 
 console.log(`status ${statusCode} : ${category}`);
+
+
+

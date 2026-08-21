@@ -5,7 +5,7 @@
 let original = [1,2,3];
 
 let copy1 = [...original];      //spread
-console.log(copy1);
+console.log("spread",  copy1);
 
 let copy2 = original.slice();
 console.log(copy2);

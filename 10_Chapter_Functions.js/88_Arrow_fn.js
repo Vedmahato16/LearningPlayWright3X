@@ -7,7 +7,7 @@ let greet = function(name){
 }
 
 //Arrow function
-let greet1 = (name1) => `Hello, ${name1}`;
+let greet1 = (name1) => `Hello, ${name1}`;      //Lazy version of function 
 
 console.log(greet("Chanda"));
 console.log(greet1("Munda"));

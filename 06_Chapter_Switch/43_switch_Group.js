@@ -4,7 +4,7 @@ switch (browser) {
     case "Chrome":
     case "Edge":
     case "Opera":
-    case "Brave":
+    case "Brave":  //multipe cases are grouped together
         console.log("You are using a Chromium-based(Project) browser.");
         break;
     case "Firefox":

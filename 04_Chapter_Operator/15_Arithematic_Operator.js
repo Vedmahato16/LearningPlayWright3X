@@ -25,11 +25,11 @@ console.log("x after *= 2:", x); // Output: x after *= 2: 24
 x /= 4; // Equivalent to x = x / 4
 console.log("x after /= 4:", x); // Output: x after /= 4: 6
 
-// 5. Modulus Assignment Operator (%=)
+// 5. Modulus Assignment Operator (%=), it will give the remainder of the division
 x %= 2; // Equivalent to x = x % 2
 console.log("x after %= 2:", x); // Output: x after %= 2: 0
 
 // 6. Exponentiation Assignment Operator (**=)
 x = 3;
-x **= 2; // Equivalent to x = x ** 2
+x **= 2; // Equivalent to x = x ** 2 or 3 ^ 2
 console.log("x after **= 2:", x); // Output: x after **= 2: 9

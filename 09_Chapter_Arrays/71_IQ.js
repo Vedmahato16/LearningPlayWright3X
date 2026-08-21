@@ -15,3 +15,4 @@ console.log(last);
 //findLastIndex()
 let lindex = nums.findLastIndex(b => b >20);
 console.log(lindex);
+

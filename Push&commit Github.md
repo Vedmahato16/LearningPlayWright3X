@@ -1,6 +1,6 @@
 # Follow the codes to commit and Push your code to your Git hub repository
 
-Steps to Push JavaScript Code to GitHub
+Steps to Push JavaScript Code to GitHub using terminal
 
 1. Initialize Git in your project folder:
    git init         
@@ -26,3 +26,6 @@ Steps to Push JavaScript Code to GitHub
    (Replace 'main' with 'master' if your branch is named master)
 
 After this, your JavaScript code will be live in your GitHub repository.
+
+
+

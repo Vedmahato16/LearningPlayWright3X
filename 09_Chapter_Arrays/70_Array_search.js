@@ -14,4 +14,4 @@ console.log(result.lastIndexOf("jump"));
 
 //Includes - it will check if value is available. Returns boolean
 
-console.log(result.includes("error"));
+console.log(result.includes("error"));      //true as value is present in array

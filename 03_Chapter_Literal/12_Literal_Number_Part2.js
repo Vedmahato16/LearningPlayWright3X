@@ -44,7 +44,6 @@ console.log("-Infinity:", -Infinity); // Output: -Infinity: -Infinity
 let notANumber = NaN;
 console.log("NaN:", notANumber);
 console.log(typeof notANumber); // Output: number
-console.log("NaN:", NaN); // Output: NaN: NaN
 console.log("0 / 0:", 0 / 0); // Output: 0 / 0: NaN
 console.log("Hello * 10:", "Hello" * 10); // Output: Hello * 10: NaN
 console.log(typeof NaN); // Output: number (this is a known quirk in JavaScript)

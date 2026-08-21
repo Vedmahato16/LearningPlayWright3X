@@ -12,4 +12,4 @@ function greetByName(name){     //Function is defined with a parameter
  greetByName("Vedic")
 
  let name1 = greetByName("Rohit");
- console.log(name1);
+ console.log(name1);        //op: undefined

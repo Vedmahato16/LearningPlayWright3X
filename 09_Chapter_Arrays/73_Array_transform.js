@@ -16,7 +16,7 @@ console.log(pass);
 
 //reduce  //not used oftenly
 
-let Add = scores.reduce((Sum,s)=>(Sum+s, 0));      //Lazy version for for loop
+let Add = scores.reduce(Sum,s)=>(Sum+s, 0);      //Lazy version for for loop
 console.log(Add);       //check this code
 
 

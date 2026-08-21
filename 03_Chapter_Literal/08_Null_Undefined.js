@@ -35,3 +35,17 @@ console.log(x); // Output: 10
 let profilePicture = null; // variable explicitly assigned null
 console.log(profilePicture);
 console.log(typeof profilePicture); // Output: object (this is a known quirk in JavaScript)
+
+// Key Difference (Summary Table)
+/*
+    Feature                     | Null                        | Undefined
+    ----------------------------|---------------------------|---------------------------
+    Explicitly assigned         | Yes                       | No
+    Represents "no value"       | Yes                       | No
+    typeof                      | typeof null returns "object"| typeof undefined returns "undefined"
+    Meaning in context          | intentially empty         |  not assigned yet 
+    who sees it                 | Developer manually        |  javascript automatically
+    == comparision              | null == undefined is true | undefined == null is true
+    === comparision             | null === undefined is false| undefined === null is false
+
+*/

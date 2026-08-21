@@ -39,10 +39,25 @@ console.log(b);
 //Difference
 // let - let does not allow to have a re-declaration
 
-let c = 10;
-let c = 10;
+// let c = 10;
+// let c = 10;
 
-//var - allow you to ave re-declaration
+//var - allow you to have re-declaration
 
 var d = 11;
 var d = 11;
+
+//same variable name with different identifier is not possible
+// var nn = "Vedic";
+// let nn = "Vedic";   //Not Allowed
+
+// let v1 = "Vedic"; 
+// var v1 = "Vedic";       //Not allowed
+
+// const pi = 3.14;
+// pi = 3;                 //Assignment for const is Not allowed
+
+const arr = [3,5,7];
+arr.push(9);              //Allowed as a is an array, we can add values into array
+
+arr = 5                   //Not allowed

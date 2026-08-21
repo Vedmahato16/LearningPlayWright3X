@@ -1,3 +1,4 @@
+// 14th July 2026
 // Types of datatypes in JavaScript
 let str = "Hello, World!"; // String
 let num = 42; // Number

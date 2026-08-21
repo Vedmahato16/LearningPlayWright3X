@@ -8,6 +8,7 @@ let num = 67;
 // else{
 //     console.log(`${num} is prime`)
 // }
+
 let count = 0;
 for(let i = 2; i<num; i++){
     if(num% i == 0){

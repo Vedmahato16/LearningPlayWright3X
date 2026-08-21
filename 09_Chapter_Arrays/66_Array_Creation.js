@@ -21,4 +21,4 @@ console.log(test)
 
 //Array.from()
 let chars = Array.from("hello");    //from() function is only introduced to break a string and store the characters seperately
-console.log(chars)
+console.log(chars);     //op: [ 'h', 'e', 'l', 'l', 'o' ]

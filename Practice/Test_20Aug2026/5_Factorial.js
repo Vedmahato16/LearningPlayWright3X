@@ -1,4 +1,4 @@
-//Find the Factorial of a Number.
+//Q5: Find the Factorial of a Number.
 
 let number = 6;
 let fact = 1

@@ -25,18 +25,8 @@ console.log(d)
 let e = [45, 56, 67];
 console.log(e.some(s => s >60));    //checks if atleat 1 value matched the condition
 
-//incude() - check if the element is element is present in array
+//incude() - check if the element is present in array
 
 let f = [45, 66, 89];
 console.log(f.includes(66));
 
-//to find unique values on array
-let g = [1,3,4,3,5,2,1]
-let unique = [];
-for(i=0; i<g.length; i++){
-    if(!unique.includes(g[i])){
-        unique.push(g[i]);
-    }
-}
-
-console.log(unique);

@@ -17,3 +17,6 @@
  //Enter block -> a is created -> (a has NO value yet) 
  // -> console.log(a) (Error) TDZ -> let a = 10;
  // a = 10;
+
+
+ //IMP: Go through the NOTES for Hoisting and TDZ

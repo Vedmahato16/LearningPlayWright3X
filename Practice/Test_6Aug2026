@@ -1,0 +1,12 @@
+
+
+function questionName(input) {
+    let results = [{ name: "open login", status: "passed", durationMs: 400 }, { name: "fill form", status: "failed", durationMs: 700 }, { name: "submit", status: "skipped", durationMs: 0 }]
+    let totalStep = results.length();
+    let answer = totalStep
+  
+
+  return answer;
+}
+
+console.log(questionName);

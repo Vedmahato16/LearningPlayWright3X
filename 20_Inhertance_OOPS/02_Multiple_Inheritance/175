@@ -1,0 +1,48 @@
+//Multiple Inhertance : Its is not a valid as single child cannot access multiple parent class
+
+class parent1{
+
+}
+
+class parent2{
+
+}
+
+// class child extends parent1, parent2{}  //A class can extend only one class
+
+//This concept can be achieved using Mixin 
+//Mixin not used as part of automation(Skip it)
+
+let loggerMixin = function(Base){
+    return class extends Base{          //first parent class
+        log(msg){
+            console.log("[Log" + msg)
+        }
+    }
+}
+
+let screenShotMixin = function(Base){
+    return class extends Base{          //second parent class
+        takeScreenshot(){
+            console.log("[screenshot] captured")
+        }
+    }
+}
+
+//Base class
+class TestCase{
+    constructor(name){
+        this.name = name
+    }
+
+    run(){
+        console.log("Running:" + this.name)
+    }
+}
+
+//apply both mixin
+class SmartTest extends screenShotMixin(loggerMixin(TestCase)){     //all the classes are called here
+        constructor(name){  
+            super(name)
+        }
+}
